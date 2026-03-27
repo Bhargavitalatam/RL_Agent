@@ -1,0 +1,20 @@
+services:
+  app:
+    build: .
+    volumes:
+      - .:/app # Mount current directory for easy development
+
+  train:
+    build: .
+    volumes:
+      - .:/app
+    command: python3 train.py --timesteps 200000
+
+  evaluate:
+    build: .
+    environment:
+      - DISPLAY=${DISPLAY} # For GUI forwarding
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix # For GUI forwarding
+      - .:/app
+    command: python3 evaluate.py --model_path models/ppo_model.zip
