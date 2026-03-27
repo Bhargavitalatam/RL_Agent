@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Double Inverted Pendulum RL Showcase</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="gradient-text">Reinforcement Learning Agent</h1>
+            <p class="subtitle">Solving the Double Inverted Pendulum with PPO & Shaped Rewards</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero-section">
+            <div class="card glass">
+                <h2>Live Simulation Preview</h2>
+                <div class="media-container">
+                    <img src="media/agent_final.gif" alt="Fully Trained Agent Animation" class="main-gif">
+                </div>
+                <p class="caption">Double Inverted Pendulum stabilized using a Proximal Policy Optimization (PPO) agent after 50,000 timesteps of reward-shaped training.</p>
+            </div>
+        </section>
+
+        <section class="details-grid">
+            <div class="card glass">
+                <h3>Learning Curve</h3>
+                <img src="reward_comparison.png" alt="Reward Comparison Plot" class="plot-img">
+                <p>Comparison between <strong>Baseline</strong> and <strong>Shaped</strong> reward functions. Notice the faster convergence and higher stability of the shaped approach.</p>
+            </div>
+            
+            <div class="card glass">
+                <h3>Technical Stack</h3>
+                <ul class="stack-list">
+                    <li><strong>Physics Engine:</strong> Pymunk</li>
+                    <li><strong>Interface:</strong> Gymnasium</li>
+                    <li><strong>Algorithm:</strong> Stable Baselines3 (PPO)</li>
+                    <li><strong>Containerization:</strong> Docker</li>
+                </ul>
+                <div class="button-group">
+                    <a href="https://github.com/Bhargavitalatam/RL_Agent" class="btn primary">View Code on GitHub</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built with ❤️ for Advanced Agentic Coding Portfolio</p>
+    </footer>
+</body>
+</html>
